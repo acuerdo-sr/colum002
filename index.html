@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美容師の働き方ガイド｜正社員・業務委託・独立型の正しい理解｜アクエルド社会保険労務士法人</title>
+  <meta name="description" content="アクエルド社会保険労務士法人が提唱する、美容師の正社員・業務委託・フランチャイズ独立の正しい理解。収入・保障・リスクを比較。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+<style>
+:root {
+  --accent:#e8720c;--accent-light:#f5a45a;--accent-dark:#c9610a;--accent-bg:#fff7f0;
+  --dark:#1a1a2e;--dark2:#16213e;--navy:#0f3460;
+  --text:#1c1c2e;--text-sub:#52526a;--text-light:#8888aa;
+  --border:#e8e8f0;--border-light:#f0f0f8;--white:#ffffff;
+  --bg-main:#fafafa;--bg-section:#f4f5f9;
+  --shadow:0 4px 28px rgba(28,28,46,0.08);
+  --shadow-sm:0 2px 12px rgba(28,28,46,0.05);
+  --shadow-lg:0 12px 48px rgba(28,28,46,0.12);
+  --shadow-accent:0 6px 24px rgba(232,114,12,0.22);
+  --radius:16px;--radius-sm:10px;--radius-xs:6px;--transition:0.28s ease;
+  --c-sei:#0f3460;--c-sei-l:#e8f0fb;
+  --c-itk:#e8720c;--c-itk-l:#fff3e8;
+  --c-fc:#6c3483;--c-fc-l:#f5eefb;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:17px}
+body{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;background:var(--bg-main);color:var(--text);line-height:1.75;overflow-x:hidden;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:100%;max-width:940px;margin:0 auto;padding:0 24px}
+.container-wide{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* HEADER */
+.header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:var(--dark);border-bottom:3px solid var(--accent);transition:var(--transition)}
+.header.scrolled{box-shadow:0 2px 24px rgba(0,0,0,0.28)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.header-logo{display:flex;align-items:center;gap:12px}
+.header-logo img{height:38px;width:38px;object-fit:cover;border-radius:50%}
+.header-logo-name{font-size:0.78rem;font-weight:700;color:rgba(255,255,255,0.82);line-height:1.3}
+.header-logo-sub{font-size:0.65rem;color:rgba(255,255,255,0.44);margin-top:1px}
+.header-nav ul{display:flex;gap:20px}
+.header-nav a{font-size:0.82rem;font-weight:500;color:rgba(255,255,255,0.78);transition:color var(--transition);position:relative}
+.header-nav a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--accent);transition:width var(--transition)}
+.header-nav a:hover,.header-nav a.active{color:#fff}
+.header-nav a:hover::after,.header-nav a.active::after{width:100%}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.hamburger span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;transition:var(--transition)}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* HERO */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;padding:100px 0 72px;background:linear-gradient(150deg,#111827 0%,#1a1a2e 45%,#0f2448 100%);overflow:hidden}
+.hero-mesh{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 50% 60% at 80% 35%,rgba(232,114,12,0.13) 0%,transparent 65%),radial-gradient(ellipse 35% 35% at 12% 72%,rgba(15,52,96,0.3) 0%,transparent 60%)}
+.hero-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,0.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.022) 1px,transparent 1px);background-size:60px 60px}
+.hero-content{position:relative;z-index:1}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border:1px solid rgba(232,114,12,0.4);border-radius:40px;font-size:0.74rem;font-weight:700;letter-spacing:0.08em;color:var(--accent-light);background:rgba(232,114,12,0.08);margin-bottom:22px}
+.hero-title{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;line-height:1.25;color:#fff;margin-bottom:16px;letter-spacing:-0.01em}
+.hero-title em{color:var(--accent-light);font-style:normal}
+.hero-lead{font-size:clamp(0.93rem,1.8vw,1.04rem);color:rgba(255,255,255,0.68);line-height:2;margin-bottom:40px;max-width:640px}
+.hero-lead strong{color:rgba(255,255,255,0.92)}
+.hero-route-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px}
+.hero-route-pill{display:flex;align-items:center;gap:9px;padding:11px 18px;border-radius:50px;font-size:0.84rem;font-weight:700;transition:transform var(--transition);cursor:default}
+.hero-route-pill:hover{transform:translateY(-2px)}
+.pill-sei{background:rgba(15,52,96,0.5);border:1.5px solid rgba(74,158,222,0.4);color:#a8d4f5}
+.pill-itk{background:rgba(232,114,12,0.18);border:1.5px solid rgba(232,114,12,0.4);color:var(--accent-light)}
+.pill-fc{background:rgba(108,52,131,0.3);border:1.5px solid rgba(168,85,247,0.35);color:#d8b4fe}
+.hero-stats{display:flex;gap:32px;flex-wrap:wrap;padding-top:36px;border-top:1px solid rgba(255,255,255,0.1)}
+.hero-stat-num{font-size:1.6rem;font-weight:900;color:var(--accent-light);line-height:1}
+.hero-stat-label{font-size:0.75rem;color:rgba(255,255,255,0.5);margin-top:4px;line-height:1.5}
+.hero-scroll{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:0.6rem;letter-spacing:0.22em;color:rgba(255,255,255,0.35)}
+.scroll-line{width:1px;height:32px;background:linear-gradient(to bottom,var(--accent),transparent);animation:sdown 1.8s ease-in-out infinite}
+@keyframes sdown{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* SECTION COMMON */
+.section{padding:88px 0}
+.section-white{background:var(--white)}
+.section-light{background:var(--bg-section)}
+.section-header{text-align:center;margin-bottom:56px}
+.section-label{display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.18em;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:3px;margin-bottom:12px}
+.section-title{font-size:clamp(1.75rem,3.5vw,2.3rem);font-weight:900;line-height:1.32;margin-bottom:14px}
+.section-desc{font-size:0.99rem;color:var(--text-sub);line-height:1.95}
+.section-desc strong{color:var(--text)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 0.65s ease,transform 0.65s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ROUTE CARDS */
+.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.route-card{background:var(--white);border:2px solid var(--border);border-radius:var(--radius);padding:28px 26px;transition:transform var(--transition),box-shadow var(--transition);position:relative;overflow:hidden}
+.route-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px}
+.rc-sei::before{background:var(--c-sei)}.rc-itk::before{background:var(--c-itk)}.rc-fc::before{background:var(--c-fc)}
+.route-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.rc-badge{display:inline-block;font-size:0.67rem;font-weight:800;letter-spacing:0.12em;padding:3px 10px;border-radius:20px;margin-bottom:14px}
+.rc-sei .rc-badge{background:var(--c-sei-l);color:var(--c-sei)}.rc-itk .rc-badge{background:var(--c-itk-l);color:var(--c-itk)}.rc-fc .rc-badge{background:var(--c-fc-l);color:var(--c-fc)}
+.rc-icon{font-size:2.2rem;margin-bottom:12px;display:block}
+.rc-sei .rc-icon{color:var(--c-sei)}.rc-itk .rc-icon{color:var(--c-itk)}.rc-fc .rc-icon{color:var(--c-fc)}
+.rc-name{font-size:1.25rem;font-weight:900;margin-bottom:8px}
+.rc-summary{font-size:0.84rem;color:var(--text-sub);line-height:1.7;margin-bottom:18px;padding-bottom:16px;border-bottom:1px dashed var(--border)}
+.rc-points{display:flex;flex-direction:column;gap:7px}
+.rc-point{display:flex;align-items:flex-start;gap:8px;font-size:0.84rem;color:var(--text-sub);line-height:1.5}
+.rcp-icon{flex-shrink:0;margin-top:1px;font-size:0.78rem}
+.rc-sei .rcp-icon{color:var(--c-sei)}.rc-itk .rcp-icon{color:var(--c-itk)}.rc-fc .rcp-icon{color:var(--c-fc)}
+.rc-verdict{margin-top:18px;padding:10px 14px;border-radius:var(--radius-xs);font-size:0.82rem;font-weight:700}
+.rc-sei .rc-verdict{background:var(--c-sei-l);color:var(--c-sei)}.rc-itk .rc-verdict{background:var(--c-itk-l);color:var(--c-itk)}.rc-fc .rc-verdict{background:var(--c-fc-l);color:var(--c-fc)}
+
+/* CURVE */
+.curve-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:36px 32px;box-shadow:var(--shadow-sm);margin-bottom:28px}
+.curve-legend{display:flex;justify-content:center;gap:28px;margin-bottom:24px;flex-wrap:wrap}
+.curve-legend-item{display:flex;align-items:center;gap:8px;font-size:0.86rem;font-weight:600;color:var(--text-sub)}
+.legend-line{width:28px;height:3px;border-radius:2px}
+canvas#incomeChart{width:100%;display:block}
+.curve-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.curve-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:22px 20px;box-shadow:var(--shadow-sm)}
+.cc-sei{border-top:4px solid var(--c-sei)}.cc-itk{border-top:4px solid var(--c-itk)}.cc-fc{border-top:4px solid var(--c-fc)}
+.curve-card-name{font-size:0.9rem;font-weight:800;margin-bottom:12px}
+.cc-sei .curve-card-name{color:var(--c-sei)}.cc-itk .curve-card-name{color:var(--c-itk)}.cc-fc .curve-card-name{color:var(--c-fc)}
+.curve-phases{display:flex;flex-direction:column;gap:8px}
+.phase-row{display:flex;align-items:center;gap:10px}
+.phase-label{font-size:0.72rem;font-weight:700;color:var(--text-light);width:52px;flex-shrink:0}
+.phase-track{flex:1;height:8px;background:var(--border-light);border-radius:4px;overflow:hidden}
+.phase-fill{height:100%;border-radius:4px;width:0;transition:width 1s ease}
+.cc-sei .phase-fill{background:linear-gradient(90deg,var(--c-sei),#4a9ede)}.cc-itk .phase-fill{background:linear-gradient(90deg,var(--c-itk),var(--accent-light))}.cc-fc .phase-fill{background:linear-gradient(90deg,var(--c-fc),#a855f7)}
+.phase-note{font-size:0.72rem;color:var(--text-light);width:62px;flex-shrink:0;text-align:right}
+.curve-card-note{margin-top:12px;font-size:0.8rem;color:var(--text-light);line-height:1.7;padding-top:10px;border-top:1px dashed var(--border)}
+
+/* COST */
+.cost-banner{display:flex;align-items:flex-start;gap:14px;background:#fff8f0;border:1.5px solid rgba(232,114,12,0.22);border-left:5px solid var(--accent);border-radius:var(--radius-sm);padding:18px 22px;margin-bottom:32px;font-size:0.93rem;color:var(--text-sub);line-height:1.75}
+.cost-banner i{color:var(--accent);font-size:1.2rem;flex-shrink:0;margin-top:2px}
+.cost-banner strong{color:var(--text)}
+.cost-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:28px}
+.cost-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:22px;box-shadow:var(--shadow-sm);transition:border-color var(--transition),transform var(--transition)}
+.cost-card:hover{border-color:#fca5a5;transform:translateY(-2px)}
+.cost-card-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.cost-card-icon{width:40px;height:40px;flex-shrink:0;background:#fff0f0;border-radius:var(--radius-xs);display:flex;align-items:center;justify-content:center;color:#dc2626;font-size:1rem}
+.cost-card-title{font-size:0.95rem;font-weight:800;color:var(--text)}
+.cost-card-body{font-size:0.88rem;color:var(--text-sub);line-height:1.85}
+.cost-card-body strong{color:#b91c1c}
+.cost-summary{background:var(--white);border:2px solid rgba(232,114,12,0.18);border-radius:var(--radius);padding:28px 32px;text-align:center;box-shadow:var(--shadow-sm)}
+.cost-summary-lead{font-size:0.75rem;font-weight:700;letter-spacing:0.1em;color:var(--accent);margin-bottom:10px}
+.cost-summary-text{font-size:1.18rem;font-weight:900;color:var(--text);line-height:1.55;margin-bottom:10px}
+.cost-summary-text em{color:var(--accent-dark);font-style:normal}
+.cost-summary-sub{font-size:0.87rem;color:var(--text-sub);line-height:1.8}
+
+/* REDEF — redesigned */
+.redef-section-inner{background:linear-gradient(160deg,#0d1525 0%,#0f2040 55%,#1a0a30 100%);border-radius:var(--radius);overflow:hidden;position:relative}
+.redef-section-inner::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.018) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+.redef-top{display:grid;grid-template-columns:1fr 80px 1fr;position:relative;z-index:1}
+.redef-col{padding:32px 32px 28px}
+.redef-col-before{background:rgba(0,0,0,0.25);border-right:1px solid rgba(255,255,255,0.07)}
+.redef-col-after{background:rgba(15,52,96,0.35)}
+.redef-col-label{display:inline-flex;align-items:center;gap:7px;font-size:0.7rem;font-weight:800;letter-spacing:0.12em;padding:5px 12px;border-radius:20px;margin-bottom:24px}
+.label-before{background:rgba(255,255,255,0.07);color:rgba(255,255,255,0.45);border:1px solid rgba(255,255,255,0.1)}
+.label-after{background:rgba(74,158,222,0.2);color:#93c5fd;border:1px solid rgba(74,158,222,0.3)}
+.redef-items{display:flex;flex-direction:column;gap:0}
+.redef-item{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,0.06);font-size:0.92rem;line-height:1.5}
+.redef-item:last-child{border-bottom:none}
+.redef-item-before{color:rgba(255,255,255,0.48)}
+.redef-item-after{color:rgba(255,255,255,0.95)}
+.redef-icon-x{width:28px;height:28px;flex-shrink:0;background:rgba(239,68,68,0.15);border:1px solid rgba(239,68,68,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#f87171;font-size:0.72rem;font-weight:900}
+.redef-icon-o{width:28px;height:28px;flex-shrink:0;background:rgba(52,211,153,0.15);border:1px solid rgba(52,211,153,0.35);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#34d399;font-size:0.78rem}
+.redef-text-before{text-decoration:line-through;text-decoration-color:rgba(255,255,255,0.2)}
+.redef-divider{display:flex;align-items:center;justify-content:center;position:relative;z-index:2}
+.redef-divider-inner{width:48px;height:48px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.1rem;box-shadow:0 0 24px rgba(232,114,12,0.5),0 0 48px rgba(232,114,12,0.2)}
+.redef-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;z-index:1;border-top:none;background:var(--white)}
+.redef-pillar{padding:26px 28px;border-right:1px solid var(--border);transition:background var(--transition)}
+.redef-pillar:last-child{border-right:none}
+.redef-pillar:hover{background:var(--bg-section)}
+.redef-pillar-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.redef-pillar-num{font-size:1.7rem;font-weight:900;color:rgba(232,114,12,0.18);line-height:1;flex-shrink:0}
+.redef-pillar-icon{width:36px;height:36px;flex-shrink:0;background:var(--c-sei-l);border-radius:var(--radius-xs);display:flex;align-items:center;justify-content:center;color:var(--c-sei);font-size:0.92rem}
+.redef-pillar-title{font-size:0.9rem;font-weight:800;color:var(--text);line-height:1.4}
+.redef-pillar-desc{font-size:0.83rem;color:var(--text-sub);line-height:1.78;margin-top:2px}
+
+/* =============================================
+   COMPARISON TABLE  ← 目玉
+   ============================================= */
+.table-section{background:var(--white);padding:96px 0}
+.table-filters{display:flex;justify-content:center;gap:10px;margin-bottom:36px;flex-wrap:wrap}
+.filter-btn{padding:9px 20px;border-radius:50px;font-size:0.83rem;font-weight:700;cursor:pointer;border:2px solid var(--border);background:var(--white);color:var(--text-sub);transition:all 0.22s ease;display:flex;align-items:center;gap:7px}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:var(--shadow-accent)}
+
+.table-outer{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow-lg);border:1.5px solid var(--border);background:var(--white);margin-bottom:24px}
+
+table.comp{width:100%;border-collapse:separate;border-spacing:0;min-width:700px}
+table.comp .col-label{position:sticky;left:0;z-index:2;background:var(--white);border-right:2px solid var(--border-light)}
+
+/* thead */
+table.comp thead tr{background:var(--dark)}
+table.comp thead th{padding:20px 28px;font-size:0.88rem;font-weight:700;color:rgba(255,255,255,0.82);text-align:left;white-space:nowrap;position:sticky;top:0;z-index:3}
+table.comp thead th:first-child{background:#141426;color:rgba(255,255,255,0.46);font-size:0.76rem;letter-spacing:0.06em;width:150px}
+table.comp thead .th-sei{border-top:4px solid #4a9ede}
+table.comp thead .th-itk{border-top:4px solid var(--accent)}
+table.comp thead .th-fc{border-top:4px solid #a855f7}
+table.comp thead th .th-icon{margin-right:7px}
+
+/* clickable col headers */
+table.comp thead th.clickable{cursor:pointer;user-select:none;transition:opacity 0.2s}
+table.comp thead th.clickable:hover{opacity:0.82}
+table.comp thead th.col-selected::after{content:' ▾';font-size:0.8rem}
+
+/* tbody rows */
+table.comp tbody tr{border-bottom:1px solid var(--border-light);transition:background 0.18s}
+table.comp tbody tr:last-child{border-bottom:none}
+table.comp tbody tr:nth-child(even){background:#fbfbfd}
+table.comp tbody tr:hover{background:#f5f0ff}
+
+/* filter states */
+table.comp tbody tr.row-dimmed td{opacity:0.28;transition:opacity 0.3s}
+table.comp tbody tr.row-highlight{background:#fff8f0!important}
+table.comp tbody tr.row-highlight td{opacity:1!important}
+
+/* column active highlight */
+table.comp td.col-sei.col-active{background:rgba(15,52,96,0.06)!important}
+table.comp td.col-itk.col-active{background:rgba(232,114,12,0.06)!important}
+table.comp td.col-fc.col-active{background:rgba(108,52,131,0.06)!important}
+
+/* cells */
+table.comp td{padding:22px 28px;font-size:0.89rem;color:var(--text-sub);line-height:1.72;vertical-align:top;transition:background 0.18s}
+table.comp td.col-label{font-size:0.87rem;font-weight:800;color:var(--text);white-space:nowrap;padding:22px 20px;background:var(--white)}
+table.comp tbody tr:nth-child(even) td.col-label{background:#fbfbfd}
+table.comp tbody tr:hover td.col-label{background:#f5f0ff}
+table.comp td+td{border-left:1px solid var(--border-light)}
+
+/* badges */
+.cbadge{display:inline-flex;align-items:center;gap:4px;font-size:0.75rem;font-weight:800;padding:4px 11px;border-radius:20px;margin-bottom:6px;white-space:nowrap;letter-spacing:0.02em}
+.cbadge-good{background:#ecfdf5;color:#059669;border:1px solid #a7f3d0}
+.cbadge-mid{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+.cbadge-risk{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca}
+.cbadge-blue{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe}
+.cbadge-pur{background:#faf5ff;color:#7c3aed;border:1px solid #ddd6fe}
+.cell-text{font-size:0.86rem;color:var(--text-sub);line-height:1.65;display:block;margin-top:2px}
+
+.table-note{padding:16px 20px;background:var(--accent-bg);border:1px solid rgba(232,114,12,0.2);border-left:4px solid var(--accent);border-radius:var(--radius-sm);font-size:0.88rem;color:var(--text-sub);line-height:1.85}
+.table-note strong{color:var(--accent-dark)}.table-note a{color:var(--accent);text-decoration:underline}
+
+/* HONEST */
+.honest-intro{background:var(--white);border:1.5px solid var(--border);border-left:5px solid var(--accent);border-radius:var(--radius-sm);padding:20px 24px;margin-bottom:32px;font-size:0.93rem;color:var(--text-sub);line-height:1.8;display:flex;align-items:flex-start;gap:14px}
+.honest-intro i{color:var(--accent);font-size:1.2rem;flex-shrink:0;margin-top:3px}
+.honest-intro strong{color:var(--text)}
+.honest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:32px}
+.honest-card{background:var(--white);border:1.5px solid var(--border);border-top:4px solid var(--accent);border-radius:var(--radius-sm);padding:24px 22px;box-shadow:var(--shadow-sm);transition:transform var(--transition),box-shadow var(--transition)}
+.honest-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.honest-card-num{font-size:2rem;font-weight:900;color:rgba(232,114,12,0.14);line-height:1;margin-bottom:10px}
+.honest-card-title{font-size:0.96rem;font-weight:800;color:var(--text);margin-bottom:10px;line-height:1.4}
+.honest-card-body{font-size:0.87rem;color:var(--text-sub);line-height:1.82}
+.honest-close{text-align:center;padding:36px 32px;background:linear-gradient(135deg,var(--dark),var(--dark2));border-radius:var(--radius);color:#fff}
+.honest-close-text{font-size:clamp(1.1rem,2.5vw,1.38rem);font-weight:900;line-height:1.55;margin-bottom:10px}
+.honest-close-text em{color:var(--accent-light);font-style:normal}
+.honest-close-sub{font-size:0.9rem;color:rgba(255,255,255,0.6);line-height:1.85}
+
+/* FOOTER */
+.footer{background:var(--dark2);border-top:1px solid rgba(255,255,255,0.08);padding:28px 0}
+.footer-inner{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.footer-logo img{width:36px;height:36px;border-radius:50%;opacity:0.75}
+.footer-info{flex:1}
+.footer-name{font-size:0.9rem;font-weight:700;color:rgba(255,255,255,0.76)}
+.footer-address{font-size:0.78rem;color:rgba(255,255,255,0.44);margin-top:2px}
+.footer-copy{font-size:0.72rem;color:rgba(255,255,255,0.3)}
+.pagetop{position:fixed;bottom:26px;right:22px;width:46px;height:46px;background:var(--accent);color:#fff;border:none;border-radius:50%;font-size:0.95rem;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-accent);opacity:0;transform:translateY(16px);transition:opacity 0.3s,transform 0.3s;z-index:900}
+.pagetop.show{opacity:1;transform:translateY(0)}
+.pagetop:hover{background:var(--accent-dark)}
+
+/* RESPONSIVE */
+@media(max-width:860px){
+  .header-nav{display:none}
+  .header-nav.open{display:flex;flex-direction:column;position:fixed;top:64px;left:0;width:100%;height:calc(100vh - 64px);background:var(--dark);padding:36px 24px;z-index:999;overflow-y:auto}
+  .header-nav.open ul{flex-direction:column;gap:0}
+  .header-nav.open a{display:block;font-size:1rem;padding:15px 0;border-bottom:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.88)}
+  .hamburger{display:flex}
+  .route-grid,.curve-cards,.cost-grid,.honest-grid{grid-template-columns:1fr}
+  .redef-top{grid-template-columns:1fr}
+  .redef-divider{padding:16px 0;transform:rotate(90deg)}
+  .redef-col{padding:28px 22px}
+  .redef-col-before{border-right:none;border-bottom:1px solid rgba(255,255,255,0.07)}
+  .redef-pillars{grid-template-columns:1fr}
+  .redef-pillar{border-right:none;border-bottom:1px solid var(--border)}
+  .redef-pillar:last-child{border-bottom:none}
+  .section{padding:64px 0}
+  .hero-stats{gap:20px}
+}
+@media(max-width:480px){
+  html{font-size:16px}
+  .footer-inner{flex-direction:column;text-align:center}
+  .header-logo-sub{display:none}
+  .filter-btn{padding:7px 14px;font-size:0.78rem}
+  .honest-close{padding:26px 18px}
+}
+</style>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="header-logo">
+      <img src="aslogo.png" alt="アクエルド社会保険労務士法人" />
+      <div>
+        <div class="header-logo-name">アクエルド社会保険労務士法人</div>
+        <div class="header-logo-sub">美容師向け キャリアパスガイド</div>
+      </div>
+    </div>
+    <nav class="header-nav" id="headerNav">
+      <ul>
+        <li><a href="#routes">3つのルート</a></li>
+        <li><a href="#curve">収入カーブ</a></li>
+        <li><a href="#cost">隠れたコスト</a></li>
+        <li><a href="#redef">正社員の真実</a></li>
+        <li><a href="#compare">比較表</a></li>
+        <li><a href="#honest">本音</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-mesh"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow"><i class="fas fa-balance-scale"></i> アクエルド社会保険労務士法人 ｜ 美容師向けキャリアパスガイド</div>
+      <h1 class="hero-title">美容師の働き方を、<br><em>正確に理解する。</em></h1>
+      <p class="hero-lead">業務委託・正社員・フランチャイズ独立。美容業界では多様な働き方が広がっています。<strong>しかし、制度の仕組みを正確に理解しないまま選択すると、収入・保障・将来の年金に大きな差</strong>が生まれます。本資料は美容師のキャリアを整理した比較ガイドです。</p>
+      <div class="hero-route-row">
+        <div class="hero-route-pill pill-sei"><i class="fas fa-building"></i> 正社員 — 安定と保障を重視</div>
+        <div class="hero-route-pill pill-itk"><i class="fas fa-file-signature"></i> 業務委託 — 自由と歩合を重視</div>
+        <div class="hero-route-pill pill-fc"><i class="fas fa-store"></i> 独立 — 経営者として挑戦</div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-num" data-count="33" data-suffix="%">0%</div><div class="hero-stat-label">東京都内の美容師求人に占める<br>業務委託の割合</div></div>
+        <div class="hero-stat"><div class="hero-stat-num" data-count="83000" data-suffix="人">0人</div><div class="hero-stat-label">フリーランスとして<br>働く美容師数（全国推計）</div></div>
+        <div class="hero-stat"><div class="hero-stat-num" data-count="40" data-suffix="%〜">0%〜</div><div class="hero-stat-label">業務委託の一般的な<br>歩合率の相場</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>SCROLL</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ① 3ルート -->
+<section class="section section-light" id="routes">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">SECTION 01 ｜ 基本定義</span>
+      <h2 class="section-title">3つの働き方の本質的な違い</h2>
+      <p class="section-desc">どれが「良い・悪い」ではありません。それぞれの設計思想を正確に把握することが、<strong>自分に合った選択の第一歩</strong>です。</p>
+    </div>
+    <div class="route-grid">
+      <div class="route-card rc-sei reveal">
+        <span class="rc-badge">TYPE 01</span>
+        <i class="fas fa-building rc-icon"></i>
+        <div class="rc-name">正社員</div>
+        <div class="rc-summary">会社に雇われ、指示のもとで働く雇用形態。健康保険・厚生年金・雇用保険の適用対象となり、各種保障が整備されている。</div>
+        <div class="rc-points">
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>傷病手当金・育休給付の対象</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>厚生年金（2階建て）に加入</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>社保料の半額を会社が負担</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>評価・昇給制度で収入が伸びる</div>
+        </div>
+        <div class="rc-verdict"><i class="fas fa-shield-alt" style="margin-right:6px;"></i>安定と保障を長期で積み上げるモデル</div>
+      </div>
+      <div class="route-card rc-itk reveal">
+        <span class="rc-badge">TYPE 02</span>
+        <i class="fas fa-file-signature rc-icon"></i>
+        <div class="rc-name">業務委託</div>
+        <div class="rc-summary">個人事業主としてサロンと契約。施術の成果報酬を受け取る形態。国保・国民年金は全額自己負担。自由度と歩合率が高い。</div>
+        <div class="rc-points">
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>歩合率40〜60%、努力が収入に直結</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>勤務時間・曜日を柔軟に設定</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>複数サロンの掛け持ちが可能</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>確定申告で経費控除ができる</div>
+        </div>
+        <div class="rc-verdict"><i class="fas fa-bolt" style="margin-right:6px;"></i>自己責任で自由と収入を最大化するモデル</div>
+      </div>
+      <div class="route-card rc-fc reveal">
+        <span class="rc-badge">TYPE 03</span>
+        <i class="fas fa-store rc-icon"></i>
+        <div class="rc-name">フランチャイズ独立</div>
+        <div class="rc-summary">本部ブランドを使い独立開業する形態。経営の主体は自分。集客・経理・採用もすべて経営者として担う。収入は経営成果に直結。</div>
+        <div class="rc-points">
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>成功すれば収入は青天井</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>本部サポートでリスクを分散</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>独立開業より初期コストが低め</div>
+          <div class="rc-point"><i class="fas fa-check rcp-icon"></i>独自のブランドを築ける</div>
+        </div>
+        <div class="rc-verdict"><i class="fas fa-rocket" style="margin-right:6px;"></i>経営リスクを取って大きな果実を狙うモデル</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ② 収入カーブ -->
+<section class="section section-white" id="curve">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">SECTION 02 ｜ 収入カーブ</span>
+      <h2 class="section-title">「今」だけ見ると、判断を間違える</h2>
+      <p class="section-desc">業務委託は初期の手取りが高く見えます。しかし<strong>5年・10年スパンで見ると</strong>、どのルートが自分に合っているかが見えてきます。</p>
+    </div>
+    <div class="curve-wrap reveal">
+      <div class="curve-legend">
+        <div class="curve-legend-item"><div class="legend-line" style="background:var(--c-sei);"></div>正社員</div>
+        <div class="curve-legend-item"><div class="legend-line" style="background:var(--c-itk);"></div>業務委託</div>
+        <div class="curve-legend-item"><div class="legend-line" style="background:var(--c-fc);"></div>FC独立（成功）</div>
+        <div class="curve-legend-item"><div class="legend-line" style="background:linear-gradient(90deg,#bbb 0,#bbb 5px,transparent 5px,transparent 10px);background-size:10px 3px;background-repeat:repeat-x;"></div>FC独立（苦戦）</div>
+      </div>
+      <canvas id="incomeChart" height="280"></canvas>
+    </div>
+    <div class="curve-cards reveal">
+      <div class="curve-card cc-sei">
+        <div class="curve-card-name"><i class="fas fa-building" style="margin-right:6px;"></i>正社員の収入推移</div>
+        <div class="curve-phases">
+          <div class="phase-row"><span class="phase-label">入職〜2年</span><div class="phase-track"><div class="phase-fill" data-width="28"></div></div><span class="phase-note">低め</span></div>
+          <div class="phase-row"><span class="phase-label">3〜5年</span><div class="phase-track"><div class="phase-fill" data-width="58"></div></div><span class="phase-note">順調に上昇</span></div>
+          <div class="phase-row"><span class="phase-label">6年〜</span><div class="phase-track"><div class="phase-fill" data-width="82"></div></div><span class="phase-note">安定高水準</span></div>
+        </div>
+        <div class="curve-card-note">評価・昇進・店販で収入が積み上がる。保障込みの実質収入はさらに高い。</div>
+      </div>
+      <div class="curve-card cc-itk">
+        <div class="curve-card-name"><i class="fas fa-file-signature" style="margin-right:6px;"></i>業務委託の収入推移</div>
+        <div class="curve-phases">
+          <div class="phase-row"><span class="phase-label">入職〜2年</span><div class="phase-track"><div class="phase-fill" data-width="62"></div></div><span class="phase-note">高め</span></div>
+          <div class="phase-row"><span class="phase-label">3〜5年</span><div class="phase-track"><div class="phase-fill" data-width="64"></div></div><span class="phase-note">横ばい傾向</span></div>
+          <div class="phase-row"><span class="phase-label">6年〜</span><div class="phase-track"><div class="phase-fill" data-width="60"></div></div><span class="phase-note">頭打ちも</span></div>
+        </div>
+        <div class="curve-card-note">指名を増やし続けないと停滞。保障コストを差し引くと手元は縮む。</div>
+      </div>
+      <div class="curve-card cc-fc">
+        <div class="curve-card-name"><i class="fas fa-store" style="margin-right:6px;"></i>FC独立の収入推移</div>
+        <div class="curve-phases">
+          <div class="phase-row"><span class="phase-label">〜2年</span><div class="phase-track"><div class="phase-fill" data-width="18"></div></div><span class="phase-note">低水準</span></div>
+          <div class="phase-row"><span class="phase-label">3〜5年</span><div class="phase-track"><div class="phase-fill" data-width="48"></div></div><span class="phase-note">分岐点</span></div>
+          <div class="phase-row"><span class="phase-label">成功時</span><div class="phase-track"><div class="phase-fill" data-width="92"></div></div><span class="phase-note">青天井</span></div>
+        </div>
+        <div class="curve-card-note">成功すれば大きいが失敗のリスクも現実にある。経営力が収入を決める。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ③ コスト -->
+<section class="section section-light" id="cost">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">SECTION 03 ｜ 業務委託の見えていないコスト</span>
+      <h2 class="section-title">「歩合が高い」だけでは<br>見えない現実</h2>
+      <p class="section-desc">業務委託のメリットは本物です。ただし、<strong>表に出にくいコストとリスクを知らないまま選ぶ</strong>ことが、後悔につながります。</p>
+    </div>
+    <div class="cost-banner reveal">
+      <i class="fas fa-info-circle"></i>
+      <div>以下は業務委託を否定するものではありません。<strong>正確に理解したうえで選んでほしい</strong>という内容を、実務で見てきた事実に基づいて整理しています。</div>
+    </div>
+    <div class="cost-grid">
+      <div class="cost-card reveal"><div class="cost-card-head"><div class="cost-card-icon"><i class="fas fa-shield-alt"></i></div><div class="cost-card-title">社会保険・保障がゼロになる</div></div><div class="cost-card-body">病気・ケガで休んだら<strong>収入はゼロ</strong>。傷病手当金も育休給付も対象外。国保・国民年金を全額自己負担し、老後の年金も正社員より大幅に少なくなります。</div></div>
+      <div class="cost-card reveal"><div class="cost-card-head"><div class="cost-card-icon"><i class="fas fa-graduation-cap"></i></div><div class="cost-card-title">教育・技術習得が止まる</div></div><div class="cost-card-body">業務委託は「施術を提供する」契約であり、<strong>育成・教育は対象外</strong>。技術セミナーの費用も自己負担。成長するかしないかは完全に自分次第です。</div></div>
+      <div class="cost-card reveal"><div class="cost-card-head"><div class="cost-card-icon"><i class="fas fa-users"></i></div><div class="cost-card-title">集客はサロン頼みになりやすい</div></div><div class="cost-card-body">サロンの集客力が弱まると自分の売上も直撃。<strong>指名客を自分で持ち続けない限り</strong>、収入の安定は保証されません。</div></div>
+      <div class="cost-card reveal"><div class="cost-card-head"><div class="cost-card-icon"><i class="fas fa-file-invoice-dollar"></i></div><div class="cost-card-title">税務・経理の負担が生じる</div></div><div class="cost-card-body">毎年確定申告が必要。経費管理・領収書整理も自己対応が基本。税理士に依頼すれば<strong>年間数万円〜のコスト</strong>が別途発生します。</div></div>
+    </div>
+    <div class="cost-summary reveal">
+      <div class="cost-summary-lead">社労士として伝えたいこと</div>
+      <div class="cost-summary-text">「自由」の裏には、<em>すべてを自分で背負うリスク</em>がある</div>
+      <div class="cost-summary-sub">業務委託を選ぶなら、民間保険・iDeCo・国民年金基金など「自己防衛の設計」をセットで持つことが、長期的に見て賢明です。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ④ 正社員の再定義 -->
+<section class="section section-light" id="redef">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">SECTION 04 ｜ 正社員の再定義</span>
+      <h2 class="section-title">「正社員＝縛られる」という<br>誤解を正す</h2>
+      <p class="section-desc">業界では「業務委託の方が稼げる」というイメージが先行しています。しかし、<strong>それは一面的な情報</strong>です。</p>
+    </div>
+
+    <div class="redef-section-inner reveal">
+      <!-- 上段：誤解 vs 現実 -->
+      <div class="redef-top">
+        <!-- 誤解 -->
+        <div class="redef-col redef-col-before">
+          <div class="redef-col-label label-before"><i class="fas fa-times-circle"></i> よくある誤解</div>
+          <div class="redef-items">
+            <div class="redef-item redef-item-before"><div class="redef-icon-x">✕</div><span class="redef-text-before">固定給だから頑張っても増えない</span></div>
+            <div class="redef-item redef-item-before"><div class="redef-icon-x">✕</div><span class="redef-text-before">会社に搾取されるだけ</span></div>
+            <div class="redef-item redef-item-before"><div class="redef-icon-x">✕</div><span class="redef-text-before">業務委託より手取りが少ない</span></div>
+            <div class="redef-item redef-item-before"><div class="redef-icon-x">✕</div><span class="redef-text-before">時間を拘束されて自由がない</span></div>
+            <div class="redef-item redef-item-before"><div class="redef-icon-x">✕</div><span class="redef-text-before">スキルアップが遅い</span></div>
+          </div>
+        </div>
+        <!-- 矢印 -->
+        <div class="redef-divider">
+          <div class="redef-divider-inner"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <!-- 現実 -->
+        <div class="redef-col redef-col-after">
+          <div class="redef-col-label label-after"><i class="fas fa-check-circle"></i> 実態（育成＋資産化モデル）</div>
+          <div class="redef-items">
+            <div class="redef-item redef-item-after"><div class="redef-icon-o"><i class="fas fa-check"></i></div>評価・昇進・店販で収入は上がる</div>
+            <div class="redef-item redef-item-after"><div class="redef-icon-o"><i class="fas fa-check"></i></div>社保の半額を会社が負担してくれる</div>
+            <div class="redef-item redef-item-after"><div class="redef-icon-o"><i class="fas fa-check"></i></div>傷病・育休・老後年金が守ってくれる</div>
+            <div class="redef-item redef-item-after"><div class="redef-icon-o"><i class="fas fa-check"></i></div>研修・教育制度で技術が確実に伸びる</div>
+            <div class="redef-item redef-item-after"><div class="redef-icon-o"><i class="fas fa-check"></i></div>チームで売上を作る経験が積める</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 下段：3つの柱 -->
+      <div class="redef-pillars">
+        <div class="redef-pillar">
+          <div class="redef-pillar-head">
+            <div class="redef-pillar-num">01</div>
+            <div class="redef-pillar-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="redef-pillar-title">技術＋店販で<br>収入が積み上がる</div>
+          </div>
+          <div class="redef-pillar-desc">スタイリスト昇格・指名率向上・店販実績で給与が連動。頑張りが評価に直結する制度設計が可能。</div>
+        </div>
+        <div class="redef-pillar">
+          <div class="redef-pillar-head">
+            <div class="redef-pillar-num">02</div>
+            <div class="redef-pillar-icon"><i class="fas fa-award"></i></div>
+            <div class="redef-pillar-title">評価制度で<br>役職・給与が上がる</div>
+          </div>
+          <div class="redef-pillar-desc">スタイリスト→チーフ→店長のキャリアライン。役職手当・昇給で長期的に収入が安定して増える。</div>
+        </div>
+        <div class="redef-pillar">
+          <div class="redef-pillar-head">
+            <div class="redef-pillar-num">03</div>
+            <div class="redef-pillar-icon"><i class="fas fa-users-cog"></i></div>
+            <div class="redef-pillar-title">チームで<br>売上が伸びていく</div>
+          </div>
+          <div class="redef-pillar-desc">個人技術だけでなく、店全体の客単価・来店頻度を高めることで収入に反映させる仕組みが作れる。</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ⑤ 比較表（目玉） -->
+<section class="table-section" id="compare">
+  <div class="container-wide">
+    <div class="section-header reveal">
+      <span class="section-label">SECTION 05 ｜ 徹底比較</span>
+      <h2 class="section-title">3ルートを一覧で比べる</h2>
+      <p class="section-desc">9つの軸で整理しました。<strong>列をクリックするとその欄を強調表示。フィルターで注目項目だけを確認</strong>できます。</p>
+    </div>
+
+    <div class="table-filters reveal">
+      <button class="filter-btn active" data-filter="all"><i class="fas fa-table"></i> すべて</button>
+      <button class="filter-btn" data-filter="income"><i class="fas fa-yen-sign"></i> 収入重視</button>
+      <button class="filter-btn" data-filter="security"><i class="fas fa-shield-alt"></i> 保障重視</button>
+      <button class="filter-btn" data-filter="freedom"><i class="fas fa-clock"></i> 自由度重視</button>
+      <button class="filter-btn" data-filter="growth"><i class="fas fa-seedling"></i> 成長・育成</button>
+    </div>
+
+    <div class="table-outer reveal">
+      <table class="comp" id="compTable">
+        <thead>
+          <tr>
+            <th class="col-label">比較項目</th>
+            <th class="th-sei col-sei clickable" data-col="sei"><i class="fas fa-building th-icon"></i>正社員</th>
+            <th class="th-itk col-itk clickable" data-col="itk"><i class="fas fa-handshake th-icon"></i>業務委託</th>
+            <th class="th-fc col-fc clickable" data-col="fc"><i class="fas fa-store th-icon"></i>フランチャイズ独立</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-tags="income">
+            <td class="col-label">収入の安定性</td>
+            <td class="col-sei"><span class="cbadge cbadge-good">◎ 高い</span><span class="cell-text">固定給で生活設計しやすい。毎月の収入が読める。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-mid">△ 変動</span><span class="cell-text">月ごとの売上・指名数に左右される。繁閑差が大きい。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-risk">× 不安定</span><span class="cell-text">立ち上がり期は特に厳しい。経営状況に全面依存。</span></td>
+          </tr>
+          <tr data-tags="income">
+            <td class="col-label">収入の上振れ</td>
+            <td class="col-sei"><span class="cbadge cbadge-mid">○ 中程度</span><span class="cell-text">役職・評価・店販の実績次第で向上する。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-good">◎ 高い</span><span class="cell-text">歩合率が高く、稼ぎたい人には魅力的。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-good">◎ 青天井</span><span class="cell-text">成功すれば経営成果がそのまま収入に反映される。</span></td>
+          </tr>
+          <tr data-tags="security">
+            <td class="col-label">社会保険・保障</td>
+            <td class="col-sei"><span class="cbadge cbadge-good">◎ 充実</span><span class="cell-text">傷病手当・育休給付・厚生年金。会社が半額負担。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-risk">× 薄い</span><span class="cell-text">国保・国民年金のみ。全額自己負担。各種手当なし。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-mid">△ 形態による</span><span class="cell-text">事業形態・雇用設計によって大きく変わる。</span></td>
+          </tr>
+          <tr data-tags="security">
+            <td class="col-label">老後の年金</td>
+            <td class="col-sei"><span class="cbadge cbadge-good">◎ 2階建て</span><span class="cell-text">国民年金＋厚生年金。受給額が大きく異なる。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-risk">× 国民年金のみ</span><span class="cell-text">基礎年金のみ。iDeCo・国民年金基金で補完が必要。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-mid">△ 設計次第</span><span class="cell-text">事業主として小規模企業共済等の活用が有効。</span></td>
+          </tr>
+          <tr data-tags="growth">
+            <td class="col-label">教育・育成</td>
+            <td class="col-sei"><span class="cbadge cbadge-good">◎ 最も充実</span><span class="cell-text">研修・セミナー・OJTが整備されていることが多い。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-risk">× 自己責任</span><span class="cell-text">自主学習・自己投資が必須。費用も自己負担。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-mid">○ 本部次第</span><span class="cell-text">本部サポートがある場合は受けやすいケースも。</span></td>
+          </tr>
+          <tr data-tags="freedom">
+            <td class="col-label">時間の自由度</td>
+            <td class="col-sei"><span class="cbadge cbadge-mid">○ 中程度</span><span class="cell-text">シフト制・有給休暇あり。育休・産休の取得も可能。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-good">◎ 高い</span><span class="cell-text">曜日・時間を柔軟に設定。副業・掛け持ちも可。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-mid">△ 名目上は高い</span><span class="cell-text">経営責任で実態は多忙になりやすい。</span></td>
+          </tr>
+          <tr data-tags="freedom">
+            <td class="col-label">税務・事務負担</td>
+            <td class="col-sei"><span class="cbadge cbadge-good">◎ 少ない</span><span class="cell-text">会社が源泉徴収・年末調整・各種手続きを担う。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-mid">△ 中程度</span><span class="cell-text">確定申告・経費管理を自己対応。税理士費用も要検討。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-risk">× 大きい</span><span class="cell-text">会計・労務・契約管理を経営者として全責任で担う。</span></td>
+          </tr>
+          <tr data-tags="income growth">
+            <td class="col-label">集客責任</td>
+            <td class="col-sei"><span class="cbadge cbadge-good">◎ 共同負担</span><span class="cell-text">サロンと分担。広告・集客はサロン側が主体。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-mid">△ 半分自分</span><span class="cell-text">指名客の顧客力が収入に直結。自分で顧客を育てる必要。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-risk">× 全部自分</span><span class="cell-text">経営者として集客のすべての責任を負う。</span></td>
+          </tr>
+          <tr data-tags="growth">
+            <td class="col-label">向いている段階</td>
+            <td class="col-sei"><span class="cbadge cbadge-blue">技術習得期・土台形成期</span><span class="cell-text">技術・接客力を磨き、キャリアの基礎を固める時期。</span></td>
+            <td class="col-itk"><span class="cbadge cbadge-mid">売上拡大期・自律拡大型</span><span class="cell-text">指名客・ファンを育て、収入を最大化したい時期。</span></td>
+            <td class="col-fc"><span class="cbadge cbadge-pur">経営挑戦期・次のフェーズ</span><span class="cell-text">独立そのものの経験を積み、事業を成長させる時期。</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-note reveal">
+      <strong>厚生労働省の見解：</strong>業務委託は有効な働き方ですが、厚生労働省は「<strong>契約の名称ではなく、実態を総合的に見て労働者性を判断する</strong>」と示しています。出勤時間の指定・業務指示の有無・専属性などによっては、名称にかかわらず雇用と判断されるケースがあります。
+      <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/keiyaku/index.html" target="_blank" rel="noopener">→ 厚生労働省の解説ページ</a>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ 本音 -->
+<section class="section section-light" id="honest">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">SECTION 06 ｜ メッセージ</span>
+      <h2 class="section-title">本資料について</h2>
+    </div>
+    <div class="honest-intro reveal">
+      <i class="fas fa-comment-dots"></i>
+      <div>この資料は、特定の働き方を「選ばせる」ためではありません。<strong>正確な情報をもとに、自分で判断してほしい</strong>という思いで作りました。業務委託でも正社員でも、正しく設計すれば良い選択になります。大切なのは「なんとなく」で選ばないことです。</div>
+    </div>
+    <div class="honest-grid">
+      <div class="honest-card reveal"><div class="honest-card-num">01</div><div class="honest-card-title">「なんとなく業務委託」が一番危ない</div><div class="honest-card-body">歩合率の高さだけを見て選んだ結果、保障の薄さ・税務負担・収入の頭打ちに後から気づくケースを多く見てきました。選ぶなら、リスクを全部知った上で。</div></div>
+      <div class="honest-card reveal"><div class="honest-card-num">02</div><div class="honest-card-title">正社員は「搾取」ではなく「育成投資」の形態</div><div class="honest-card-body">社会保険の会社負担・教育コスト・評価制度を含めると、正社員の「実質的な処遇」は手取りの数字よりずっと大きい。正しく比較することが大切です。</div></div>
+      <div class="honest-card reveal"><div class="honest-card-num">03</div><div class="honest-card-title">どの形を選ぶかは、あなたが決めていい</div><div class="honest-card-body">業務委託・正社員・独立、それぞれに正解があります。今の自分の状況・将来の目標・家族の状況で、最適解は変わります。わかって選んだ道が、正解です。</div></div>
+    </div>
+    <div class="honest-close reveal">
+      <div class="honest-close-text">正確な情報で選んだ道は、<em>どれも正解になる。</em></div>
+      <div class="honest-close-sub">雇用形態の変更・契約内容の確認・社会保障の見直しなど、<br>ご相談はアクエルド社会保険労務士法人までお気軽にどうぞ。</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-logo"><img src="aslogo.png" alt="アクエルド社会保険労務士法人" /></div>
+    <div class="footer-info"><p class="footer-name">アクエルド社会保険労務士法人</p><p class="footer-address">福岡市中央区舞鶴1-2-8 セントラルビル4F ｜ TEL 092-753-7550</p></div>
+    <div class="footer-copy"><p>&copy; 2026 アクエルド社会保険労務士法人 All Rights Reserved.</p></div>
+  </div>
+</footer>
+
+<button class="pagetop" id="pagetop" aria-label="ページトップへ"><i class="fas fa-chevron-up"></i></button>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  /* ── Header / Pagetop ── */
+  const header = document.getElementById('header');
+  const pagetop = document.getElementById('pagetop');
+  function onScroll() {
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 60);
+    pagetop.classList.toggle('show', y > 340);
+    updateNavActive();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  pagetop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* ── Hamburger ── */
+  const hamburger = document.getElementById('hamburger');
+  const headerNav = document.getElementById('headerNav');
+  hamburger.addEventListener('click', () => {
+    const o = hamburger.classList.toggle('open');
+    headerNav.classList.toggle('open', o);
+    document.body.style.overflow = o ? 'hidden' : '';
+  });
+  headerNav.querySelectorAll('a').forEach(l => l.addEventListener('click', () => {
+    hamburger.classList.remove('open'); headerNav.classList.remove('open'); document.body.style.overflow = '';
+  }));
+  document.addEventListener('click', e => {
+    if (!header.contains(e.target) && headerNav.classList.contains('open')) {
+      hamburger.classList.remove('open'); headerNav.classList.remove('open'); document.body.style.overflow = '';
+    }
+  });
+
+  /* ── Smooth Scroll ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const h = this.getAttribute('href');
+      if (h === '#') return;
+      e.preventDefault();
+      const t = document.querySelector(h);
+      if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
+    });
+  });
+
+  /* ── Nav Active ── */
+  const navLinks = document.querySelectorAll('.header-nav a');
+  const navSecs = [];
+  navLinks.forEach(l => { const h = l.getAttribute('href'); if (h && h !== '#') { const s = document.querySelector(h); if (s) navSecs.push({ link: l, sec: s }); } });
+  function updateNavActive() {
+    let cur = null;
+    navSecs.forEach(({ sec }) => { if (sec.getBoundingClientRect().top - 120 <= 0) cur = sec.id; });
+    navLinks.forEach(l => l.classList.toggle('active', cur && l.getAttribute('href') === `#${cur}`));
+  }
+  onScroll();
+
+  /* ── Reveal ── */
+  const revealEls = document.querySelectorAll('.reveal');
+  const ro = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const idx = Array.from(revealEls).indexOf(entry.target);
+        setTimeout(() => entry.target.classList.add('visible'), (idx % 5) * 75);
+        ro.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.07 });
+  revealEls.forEach(el => ro.observe(el));
+
+  /* ── Animated Counter ── */
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.count, 10);
+    const suffix = el.dataset.suffix || '';
+    const dur = 1400;
+    const start = performance.now();
+    function tick(now) {
+      const pct = Math.min((now - start) / dur, 1);
+      const ease = 1 - Math.pow(1 - pct, 3);
+      const val = Math.floor(ease * target);
+      el.textContent = target >= 1000 ? val.toLocaleString() + suffix : val + suffix;
+      if (pct < 1) requestAnimationFrame(tick);
+      else el.textContent = target >= 1000 ? target.toLocaleString() + suffix : target + suffix;
+    }
+    requestAnimationFrame(tick);
+  }
+  const cntObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); cntObs.unobserve(e.target); } });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-count]').forEach(el => cntObs.observe(el));
+
+  /* ── Income Curve (Canvas) ── */
+  const canvas = document.getElementById('incomeChart');
+  if (canvas) {
+    const ctx = canvas.getContext('2d');
+    const PAD = { top: 24, right: 88, bottom: 50, left: 56 };
+    let hasAnimated = false;
+
+    function resize() {
+      const dpr = window.devicePixelRatio || 1;
+      const w = canvas.parentElement.clientWidth;
+      canvas.width = w * dpr; canvas.height = 280 * dpr;
+      canvas.style.width = w + 'px'; canvas.style.height = '280px';
+      ctx.scale(dpr, dpr);
+    }
+    resize();
+    window.addEventListener('resize', () => { resize(); if (hasAnimated) drawChart(1); });
+
+    const pts = {
+      sei: [[0,.18],[.2,.3],[.4,.46],[.6,.62],[.8,.76],[1,.84]],
+      itk: [[0,.60],[.2,.63],[.4,.65],[.6,.64],[.8,.62],[1,.60]],
+      fcS: [[0,.10],[.25,.15],[.5,.30],[.65,.58],[.78,.82],[.9,.95],[1,1.02]],
+      fcF: [[0,.10],[.25,.14],[.5,.20],[.7,.22],[.85,.21],[1,.19]]
+    };
+
+    function getXY(series, t, W, H) {
+      const arr = pts[series];
+      let i = 0;
+      for (; i < arr.length - 2; i++) if (t <= arr[i+1][0]) break;
+      const a = arr[i], b = arr[i+1];
+      const lt = (t - a[0]) / (b[0] - a[0]);
+      return { x: PAD.left + (a[0] + lt*(b[0]-a[0]))*W, y: PAD.top + (1-(a[1]+lt*(b[1]-a[1])))*H };
+    }
+
+    function drawSeries(series, color, dash, prog, W, H, label) {
+      const steps = 100;
+      ctx.save();
+      ctx.strokeStyle = color; ctx.lineWidth = 2.8; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      if (dash) ctx.setLineDash(dash);
+      ctx.beginPath();
+      for (let i = 0; i <= steps; i++) {
+        const t = (i / steps) * prog;
+        const p = getXY(series, Math.min(t, 1), W, H);
+        i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y);
+      }
+      ctx.stroke(); ctx.setLineDash([]);
+      if (prog > 0.97 && label) {
+        const end = getXY(series, 1, W, H);
+        ctx.fillStyle = color; ctx.font = 'bold 11px "Hiragino Sans","Noto Sans JP",sans-serif';
+        ctx.textAlign = 'left'; ctx.fillText(label, end.x + 6, end.y + 4);
+      }
+      ctx.restore();
+    }
+
+    function drawChart(prog) {
+      const W = canvas.clientWidth - PAD.left - PAD.right;
+      const H = 280 - PAD.top - PAD.bottom;
+      ctx.clearRect(0, 0, canvas.clientWidth, 280);
+
+      // grid
+      ctx.strokeStyle = '#f0f0f8'; ctx.lineWidth = 1;
+      [.25,.5,.75,1].forEach(fy => {
+        const y = PAD.top + (1-fy)*H;
+        ctx.beginPath(); ctx.moveTo(PAD.left, y); ctx.lineTo(PAD.left+W, y); ctx.stroke();
+      });
+      [0,.2,.4,.6,.8,1].forEach(fx => {
+        const x = PAD.left + fx*W;
+        ctx.beginPath(); ctx.moveTo(x, PAD.top); ctx.lineTo(x, PAD.top+H); ctx.stroke();
+      });
+
+      // axes
+      ctx.strokeStyle = '#d4d4e8'; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(PAD.left, PAD.top); ctx.lineTo(PAD.left, PAD.top+H+2); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(PAD.left-2, PAD.top+H); ctx.lineTo(PAD.left+W, PAD.top+H); ctx.stroke();
+
+      // y labels
+      ctx.fillStyle = '#9999bb'; ctx.font = '11px "Hiragino Sans","Noto Sans JP",sans-serif'; ctx.textAlign = 'right';
+      ['低','中','高','最高'].forEach((l,i) => {
+        ctx.fillText(l, PAD.left-7, PAD.top + (1-i/3)*H + 4);
+      });
+      // x labels
+      ctx.textAlign = 'center';
+      ['入職','2年','4年','6年','8年','10年'].forEach((l,i) => {
+        ctx.fillText(l, PAD.left + (i/5)*W, PAD.top+H+20);
+      });
+
+      drawSeries('sei', '#0f3460', null, prog, W, H, '正社員');
+      drawSeries('itk', '#e8720c', null, prog, W, H, '業務委託');
+      drawSeries('fcS', '#6c3483', null, prog, W, H, 'FC成功');
+      drawSeries('fcF', '#aaa',    [5,4], prog, W, H, 'FC苦戦');
+
+      // annotation
+      if (prog > 0.55) {
+        ctx.save();
+        ctx.globalAlpha = Math.min((prog-0.55)*2.2, 0.75);
+        const ax = PAD.left + 0.62*W, ay = PAD.top + (1-0.63)*H - 14;
+        ctx.fillStyle = '#e8720c';
+        ctx.font = '11px "Hiragino Sans","Noto Sans JP",sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('頭打ちになりやすい ↑', ax, ay);
+        ctx.restore();
+      }
+    }
+
+    const chartObs = new IntersectionObserver(entries => {
+      if (entries[0].isIntersecting && !hasAnimated) {
+        hasAnimated = true;
+        const dur = 1800, start = performance.now();
+        function tick(now) {
+          const t = Math.min((now-start)/dur, 1);
+          drawChart(1 - Math.pow(1-t, 3));
+          if (t < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+        chartObs.disconnect();
+      }
+    }, { threshold: 0.2 });
+    chartObs.observe(canvas);
+    drawChart(0);
+  }
+
+  /* ── Phase bars ── */
+  const phaseObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.phase-fill').forEach((bar, i) => {
+          const w = bar.dataset.width;
+          setTimeout(() => { bar.style.transition='width 0.95s cubic-bezier(.4,0,.2,1)'; bar.style.width = w+'%'; }, 260+i*140);
+        });
+        phaseObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.curve-card').forEach(el => phaseObs.observe(el));
+
+  /* ── Table: Column Click Highlight ── */
+  const table = document.getElementById('compTable');
+  if (table) {
+    let activeCol = null;
+    table.querySelectorAll('thead th.clickable').forEach(th => {
+      th.addEventListener('click', () => {
+        const col = th.dataset.col;
+        const wasActive = activeCol === col;
+        // reset
+        table.querySelectorAll('.col-sei,.col-itk,.col-fc').forEach(c => c.classList.remove('col-active'));
+        table.querySelectorAll('thead th.clickable').forEach(h => h.classList.remove('col-selected'));
+        if (!wasActive) {
+          activeCol = col;
+          table.querySelectorAll(`.col-${col}`).forEach(c => c.classList.add('col-active'));
+          th.classList.add('col-selected');
+        } else {
+          activeCol = null;
+        }
+      });
+    });
+
+    /* ── Filter Tabs ── */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        table.querySelectorAll('tbody tr').forEach(row => {
+          if (f === 'all') {
+            row.classList.remove('row-dimmed','row-highlight');
+          } else {
+            const tags = row.dataset.tags || '';
+            if (tags.includes(f)) { row.classList.remove('row-dimmed'); row.classList.add('row-highlight'); }
+            else { row.classList.remove('row-highlight'); row.classList.add('row-dimmed'); }
+          }
+        });
+      });
+    });
+  }
+
+});
+</script>
+</body>
+</html>
